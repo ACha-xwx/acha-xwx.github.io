@@ -40,6 +40,11 @@
 <script src="/js/lib/highlight.js"></script>
 
 
+<script src="https://s4.zstatic.net/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://s4.zstatic.net/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<link rel="stylesheet" href="https://s4.zstatic.net/ajax/libs/KaTeX/0.16.9/katex.min.css" />
+<script src="/js/lib/math.js"></script>
+
 
 <script src="/js/lib/preview.js"></script>
 
@@ -55,7 +60,7 @@
 
 <link rel="stylesheet" href="/css/main.css" />
 
-  <meta name="generator" content="Hexo 7.3.0"><link rel="alternate" href="/atom.xml" title="阿猹的小窝" type="application/atom+xml">
+  <meta name="generator" content="Hexo 8.1.2"><link rel="alternate" href="/atom.xml" title="阿猹的小窝" type="application/atom+xml">
 <link rel="alternate" href="/rss2.xml" title="阿猹的小窝" type="application/rss+xml">
 </head>
 
@@ -243,21 +248,21 @@
             
             <span class="tag">
                 
-                <a href="/tags/Tinyhttpd/" style="color: #00bcd4">
+                <a href="/tags/Tinyhttpd/" style="color: #03a9f4">
                     Tinyhttpd
                 </a>
             </span>
             
             <span class="tag">
                 
-                <a href="/tags/C%E8%AF%AD%E8%A8%80/" style="color: #ff7d73">
+                <a href="/tags/C%E8%AF%AD%E8%A8%80/" style="color: #00a596">
                     C语言
                 </a>
             </span>
             
             <span class="tag">
                 
-                <a href="/tags/%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/" style="color: #ffa2c4">
+                <a href="/tags/%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/" style="color: #03a9f4">
                     个人博客
                 </a>
             </span>
@@ -356,7 +361,18 @@
           </transition>
           
     </div>
-    <script src="/js/main.js"></script>
+    <!-- studio-mermaid-prepare -->
+    <script>
+      for (const code of document.querySelectorAll('pre > code.mermaid, pre > code.language-mermaid, figure.highlight.mermaid, pre.mermaid')) {
+        const diagram = document.createElement('div');
+        diagram.className = 'mermaid';
+        const lines = code.querySelectorAll('td.code .line');
+        diagram.textContent = lines.length ? Array.from(lines, line => line.textContent).join('\n') : code.textContent;
+        diagram.dataset.diagramSource = encodeURIComponent(diagram.textContent);
+        (code.matches('code') ? code.parentElement : code).replaceWith(diagram);
+      }
+    </script>
+<script src="/js/main.js"></script>
     
       
 
@@ -650,5 +666,24 @@
             }
             animate();
           </script>
-  </body>
+  <script type="module">
+      const diagrams = [];
+      for (const block of document.querySelectorAll('figure.highlight.mermaid, pre code.language-mermaid, .mermaid')) {
+        if (!block.isConnected) continue;
+        const container = block.matches('code') ? block.parentElement : block;
+        const lines = block.querySelectorAll('td.code .line');
+        const text = lines.length ? Array.from(lines, line => line.textContent).join('\n') : block.textContent;
+        const diagram = document.createElement('pre');
+        diagram.className = 'mermaid';
+        diagram.textContent = block.dataset.diagramSource ? decodeURIComponent(block.dataset.diagramSource) : text;
+        container.replaceWith(diagram);
+        diagrams.push(diagram);
+      }
+      if (diagrams.length) {
+        const { default: mermaid } = await import('https://cdn.jsdelivr.net/npm/mermaid@11.12.2/dist/mermaid.esm.min.mjs');
+        mermaid.initialize({ startOnLoad: false, securityLevel: 'strict' });
+        await mermaid.run({ nodes: diagrams });
+      }
+    </script>
+</body>
   </html>

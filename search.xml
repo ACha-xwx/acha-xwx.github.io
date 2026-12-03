@@ -1,6 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
+    <title>哈基米将永远是我心中的第一AI</title>
+    <url>/2026/12/04/%E5%93%88%E5%9F%BA%E7%B1%B3%E5%B0%86%E6%B0%B8%E8%BF%9C%E6%98%AF%E6%88%91%E5%BF%83%E4%B8%AD%E7%9A%84%E7%AC%AC%E4%B8%80AI/</url>
+    <content><![CDATA[
+
+
+
+（话说好像又是好久都没有更新我的博客了诶（小声））
+想起来自己开始接触AI Agent的时间，或许自己永远都忘不掉吧，2026.4.1，这谁忘得掉，愚人节啊喂！（好吧其实是2026年3月31日来着）。我还记得那是个下午，当时xzx兴冲冲的跑到我这里，说他发现了一个很牛逼的东西，然后就给我电脑上装了一个Codex，嗯对当时还叫Codex呢，当时登的还是免费的账号来着。
+其实当时对于Codex这个东西是不屑一顾的，因为那个时候我正沉醉于网页版的Gemini对话编程呢，那段时间好像是一直都在修我的博客，以及推进我们的、一直在被导师压力push的大创项目。但是tbh，当时确实深深的被Agent直接操控电脑上的文件的方便性给震撼到了，但是我们今天的主题也不是这个（）
+回到我的手搓时代。我之所以了解Gemini，还是因为去年12月份Gemini推出的美国大学生认证可以领取一整年的Pro会员的事情，这也是我第一次尝试去使用一个国外的AI。虽然高中英语阅读题里面经常会做到ChatGPT之类的新闻（我还清楚地记得我们英语老师喜欢把ChatGPT读成ChatGapt，她当时还专门给我们花了十几分钟讲了讲ChatGPT的GPT是什么意思来着），可是也只是停留在了纸面上的记忆。于是乎我便通过一些神秘的小手段（我记得是代过SheerID来着，没想到今年还是SheerID，只不过更难过了，后面会说）成为了一个美国大学生（喂！不是说好了要为国铸剑吗！）领到了Pro会员。正好期末周，于是我便发现了Gemini对于我复习微积分的极大帮助。我也用Gemini帮我分析了我们萌创的项目，没想到它真的帮我解决了很多很多的问题，于是我便开始依赖起了AI。
+
+
+Gemini写脚本帮我装可恶的微软大战代码
+
+
+
+Gemini带我复习
+
+
+
+
+Gemini带我做寒假专业实践
+
+
+
+Gemini带我做我的博客。第一次认识iframe框架，学会从GitHub找合适的开源项目，了解Twikoo、Vercel、MongoDB、Cloudflare、SMTP邮件收发过程，第一次真正学会配置网站的DNS解析，第一次使用Vercel云端远程托管部署项目，第一次白嫖一台Azure VPS，拥有自己的服务器并学会用SSH访问连接服务器。
+
+
+我与Gemini的记忆-1
+
+
+
+
+
+
+
+我与Gemini的记忆-2
+
+
+
+
+
+
+
+我与Gemini的记忆-3
+
+
+
+
+
+
+只可惜，最长上下文的那个对话被我删掉了，里面有早期阿猹挣扎着与模型上下文作斗争的珍贵影像（bushi）（其实当时连上下文是啥都不知道）。当时Gemini甚至还是2.0版本，是一只小小哈基米！
+我们寒假专业实践的项目，很大一部分也都是Gemini和我一起完成的。它教我控虚拟机，给我解释晦涩难懂的线程池、SDS和那个Tinyhttpd，之所以寒假专业实践能获得一等奖，我觉得Gemini其中的功劳不可磨灭。也是，当时用Gemini做项目在我们年级已经能算做降维打击了（叉腰）。
+自从4月开始用Codex之后，Gemini在我使用AI中的地位慢慢变成了一个日常型的AI。生活中有啥事情都是直接问Gemini的，甚至会不厌其烦的先把魔法开着，然后再问问题。没办法，美国大豆包是真香啊！
+就这么持续到了今年的12月份，我和Gemini认识也一年了，这一年谷歌一直在不断迭代哈基米，牢牢坐实了御三家里面不可替代的地位。从2.0，到2.5，到3 Pro（真香！接入谷歌自家搜索引擎，妈妈再也不怕我找不到国外参考文献了！），3 Flash，3.1Pro，3.5 Flash，3.6 Flash，3.7 Flash，3.8-Flash（致敬传奇谷歌在26年5月AI迭代还没现在这么卷的时候坚持每个月更新一个版本），到4 Argon，4 Carbon，4 Hydrogen，4 Neon，在我眼里也算个小孩子慢慢长大了吧。不过我的白嫖Pro会员也快到期了，再加上Codex使用疲劳（GPT在我眼里就是一个死板的小书呆子，审美差的没边了（唉我正好揽到的活还全都是前端设计，你说这不胡闹呢吗），还不说人话），再加上最近Antigravity在网上火了，再加上学生认证后的日区学生优惠Pro只要720JPY一个月（30块一个月Pro，这谁不心动啊喂），种种因素之下我于是又准备白嫖一下谷谷歌歌（这次是花钱了，不算白嫖！）。过SheerID验证我无疑是幸运的，在谷歌控死学生认证的审核之下，我找着了一个办法通过了认证，甚至时间非常短，不不不我无疑是幸运的。
+
+有了崭新的Pro特权，我第一时间下载了Antigravity，安装了一些插件。真的好看呀！简直直接治好了我的Codex暗黑风格主题不耐受症。
+
+使用一段时间后，我发现哈基米还是之前那个有活力的哈基米。不得不说的是，比GPT有人味儿多了！于是我便突发奇想，做了一个skill，让反重力可以调用Codex的对话，实现Gemini指挥GPT干活，因为GPT代码能力强但视觉审美和前端能力弱、Gemini前端审美不错但代码能力不足，把两者融合起来我觉得可以实现不错的效果。于是codex-collab-bridge便诞生了。Github使用一段时间之后我就发现了它的好处。除了一开始说的问题得到解决，把工作和验收分派到两个智能体，可以很大程度上缓解模型自己给自己无条件pass的问题！于是秉持着开源原则，我把GitHub仓库开源了，用4 Neon做了一个视频发到了哔哩哔哩和抖音。BiliBili、抖音不得不说，这个封面做的也是很好看的啊！
+
+碎碎念了半天，自己都不知道自己在说什么了。有时候看着现在电脑满屏幕都是Agent的窗口，心里其实很怀念之前在网页和本地之间复制粘贴的日子。可以说，那时候对Gemini，甚至于是对整个AI的初识，奠定了如今我的很大一部分成就和体会。但是你要问我还想回到之前网页编程的时候吗，哈哈哈哈，我肯定会直接甩给你一个“不”字，毕竟吃到了Agent工作流的甜头，谁还愿意再回去吃苦呀！
+最后，不管怎么说，在我心里哈基米将永远是第一的AI！
+]]></content>
+      <categories>
+        <category>随笔</category>
+      </categories>
+  </entry>
+  <entry>
     <title>提示词要不要讲礼貌：大创项目小记</title>
     <url>/2026/05/16/%E6%8F%90%E7%A4%BA%E8%AF%8D%E8%A6%81%E4%B8%8D%E8%A6%81%E8%AE%B2%E7%A4%BC%E8%B2%8C%EF%BC%9A%E5%A4%A7%E5%88%9B%E9%A1%B9%E7%9B%AE%E5%B0%8F%E8%AE%B0/</url>
     <content><![CDATA[
@@ -136,42 +204,6 @@ Codes/ 里则是数据构建、实验运行、清洗、统计分析和出图脚�
         <tag>大创项目</tag>
         <tag>大语言模型</tag>
         <tag>提示词工程</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>收拾，整理，以及翻新...</title>
-    <url>/2026/03/08/%E6%94%B6%E6%8B%BE%EF%BC%8C%E6%95%B4%E7%90%86%EF%BC%8C%E4%BB%A5%E5%8F%8A%E7%BF%BB%E6%96%B0/</url>
-    <content><![CDATA[
-
-
-
-是一些碎碎念啊……
-
-
-
-好久没有进行这个网站的维护工作了，甚至，可以说，连最基本的发送博客文章也没有……仿佛这个博客网站只是在高三紧张学习节点的寒假期间找到的一个缓解压力方式罢了。进入大学，学习，游戏，亦或是杂七杂八的事情，仿佛也跟本没有为这个小小的网站留一片栖存之地。若不是寒假作业（Tinyhttpd-Refactored）的存在，或许阿猹的小窝还会在我电脑一隅尘封良久……
-不管怎么样，我终究还是想起你了，不是吗😎
-收拾起了以前没有做完的旧摊子，把 About，Categories 和 Tags 这三个板块全部做完了（其实就是在终端创建一个文章的事儿，之前却一直没有弄……）
-随后加入了 Archives 页面内的站内帖子搜索功能，加入了博客文章的评论功能。
-一开始使用 Giscus ，但是后来发现 Giscus 必须登录 Github 才可以发送评论……于是换成了 Twikoo （https://github.com/twikoojs/twikoo）。
-Twikoo 使用了免费的MongoDB数据库，然后在 Vercel 上云端部署了 Twikoo，并将 Twikoo 连接到了我的 Hexo 主题里。
-在部署好了 Twikoo 后，开通了即时消息推送（使用 Qmsg酱）以及邮件通知提醒。并且给 Twikoo 加了 Cloudflare Turnstile 验证码（别说，Cloudflare 还真不愧是我们的赛博菩萨😂）
-随后加入了鼠标轨迹显示、FPS显示、网页名称变化以及 APlayer 播放器，里面塞了我的一个网易云歌单。简单做了一个毛玻璃效果，加入了一个旋钮开关并同时做了手机端适配。后来优化了一下网页性能。用 Vercel 给网页做了分流，加快了国内访问本网站的速度。
-加入了网页访问量统计。
-然后加入了Groceries Box页面，里面存放我弄的乱七八糟的小东西们。首先是 Dino Run（https://wayou.github.io/t-rex-runner/），Chrome的小彩蛋，一个基于 HTML，十分经典的恐龙快跑小游戏。
-然后加入了 Qexo ——管理 Hexo 的开源在线后台 （https://github.com/Qexo/Qexo），同样使用 MongoDB 数据库，Vercel 部署。同时给网页菜单栏加入了 Write! 板块，直接通向这个后台。
-在上数据结构课程的时候看到 HelloGithub 公众号发布的文章（真的是很棒的一个公众号！）里提到一个 JS 项目 cloud-mail（https://github.com/maillab/cloud-mail），于是萌生出制作一个以自己域名结尾的专属邮箱的想法。这个邮箱系统基于 Cloudflare Workers。利用 Cloudflare Email Routing 接收邮件，转交给 Cloudflare Workers 处理，最后把邮件正文存在 Cloudflare D1 这个边缘 SQL 数据库里。
-
-以后还会加一些什么功能呢？就看我能在Github上找到什么好东西吧！
-至少，按时更新帖子才是重要的😜
-那么，就先到这里吧。一起加油！
-]]></content>
-      <categories>
-        <category>随笔</category>
-      </categories>
-      <tags>
-        <tag>随笔</tag>
-        <tag>更新说明</tag>
       </tags>
   </entry>
   <entry>
@@ -355,45 +387,40 @@ Twikoo 使用了免费的MongoDB数据库，然后在 Vercel 上云端部署了 
       </tags>
   </entry>
   <entry>
-    <title>更新说明</title>
-    <url>/2026/03/11/%E6%9B%B4%E6%96%B0%E8%AF%B4%E6%98%8E%202026.3.11/</url>
-    <content><![CDATA[2026.3.11 更新说明
+    <title>收拾，整理，以及翻新...</title>
+    <url>/2026/03/08/%E6%94%B6%E6%8B%BE%EF%BC%8C%E6%95%B4%E7%90%86%EF%BC%8C%E4%BB%A5%E5%8F%8A%E7%BF%BB%E6%96%B0/</url>
+    <content><![CDATA[
 
 
 
+是一些碎碎念啊……
 
 
 
-添加了 Groceries Box 里的 ASCII Art Converter 板块 (就是一个图片转 ASCII 字符画的小工具)。
-排版了 Groceries Box 的卡片样式。
-添加了 Groceries Box 里的 Emoji Combiner 板块，使用 Cloudflare Workers AI，调用模型 llama-4-scout-17b-16e-instruct ，通过 Cloudflare Workers 完成前后端对接。
-添加了 ASCII Art Converter 的 “切换显示底色” 功能，添加了一键复制生成结果的功能。
-添加了 Emoji Combiner 的表情选择数量，修改了表情显示的排列方式。
-修改了 ASCII Art Converter 的输出结果显示逻辑，修复了由于图片过大而导致无法完整显示输出结果的 Bug。
-由于 Cloudflare Workers AI在国内无法访问，Emoji Combiner 的输出结果无法显示，将 Emoji Combiner 本体移植到 Vercel 进行云端部署，借用 Vercel 的加速节点来实现访问 Cloudflare Workers AI。
-添加了 Groceries Box 卡片的边框特效样式。
-添加了 ASCII Art Converter 和 Emoji Combiner 的手机端适配。
-添加了 Groceries Box 里的 PDF Craft （https://github.com/PDFCraftTool/pdfcraft）这个开源 PDF 在线编辑器，将其部署到 Vercel 进行快速访问。
-修改了文章《收拾，整理，以及翻新…》里引用 GitHub 项目链接错误的问题。
-修改了一些文章和杂货箱卡片的 Tag。
+好久没有进行这个网站的维护工作了，甚至，可以说，连最基本的发送博客文章也没有……仿佛这个博客网站只是在高三紧张学习节点的寒假期间找到的一个缓解压力方式罢了。进入大学，学习，游戏，亦或是杂七杂八的事情，仿佛也跟本没有为这个小小的网站留一片栖存之地。若不是寒假作业（Tinyhttpd-Refactored）的存在，或许阿猹的小窝还会在我电脑一隅尘封良久……
+不管怎么样，我终究还是想起你了，不是吗😎
+收拾起了以前没有做完的旧摊子，把 About，Categories 和 Tags 这三个板块全部做完了（其实就是在终端创建一个文章的事儿，之前却一直没有弄……）
+随后加入了 Archives 页面内的站内帖子搜索功能，加入了博客文章的评论功能。
+一开始使用 Giscus ，但是后来发现 Giscus 必须登录 Github 才可以发送评论……于是换成了 Twikoo （https://github.com/twikoojs/twikoo）。
+Twikoo 使用了免费的MongoDB数据库，然后在 Vercel 上云端部署了 Twikoo，并将 Twikoo 连接到了我的 Hexo 主题里。
+在部署好了 Twikoo 后，开通了即时消息推送（使用 Qmsg酱）以及邮件通知提醒。并且给 Twikoo 加了 Cloudflare Turnstile 验证码（别说，Cloudflare 还真不愧是我们的赛博菩萨😂）
+随后加入了鼠标轨迹显示、FPS显示、网页名称变化以及 APlayer 播放器，里面塞了我的一个网易云歌单。简单做了一个毛玻璃效果，加入了一个旋钮开关并同时做了手机端适配。后来优化了一下网页性能。用 Vercel 给网页做了分流，加快了国内访问本网站的速度。
+加入了网页访问量统计。
+然后加入了Groceries Box页面，里面存放我弄的乱七八糟的小东西们。首先是 Dino Run（https://wayou.github.io/t-rex-runner/），Chrome的小彩蛋，一个基于 HTML，十分经典的恐龙快跑小游戏。
+然后加入了 Qexo ——管理 Hexo 的开源在线后台 （https://github.com/Qexo/Qexo），同样使用 MongoDB 数据库，Vercel 部署。同时给网页菜单栏加入了 Write! 板块，直接通向这个后台。
+在上数据结构课程的时候看到 HelloGithub 公众号发布的文章（真的是很棒的一个公众号！）里提到一个 JS 项目 cloud-mail（https://github.com/maillab/cloud-mail），于是萌生出制作一个以自己域名结尾的专属邮箱的想法。这个邮箱系统基于 Cloudflare Workers。利用 Cloudflare Email Routing 接收邮件，转交给 Cloudflare Workers 处理，最后把邮件正文存在 Cloudflare D1 这个边缘 SQL 数据库里。
+
+以后还会加一些什么功能呢？就看我能在Github上找到什么好东西吧！
+至少，按时更新帖子才是重要的😜
+那么，就先到这里吧。一起加油！
 ]]></content>
       <categories>
-        <category>更新说明</category>
+        <category>随笔</category>
       </categories>
       <tags>
+        <tag>随笔</tag>
         <tag>更新说明</tag>
       </tags>
-  </entry>
-  <entry>
-    <title>新年快乐！！</title>
-    <url>/2024/12/31/%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90%EF%BC%81%EF%BC%81/</url>
-    <content><![CDATA[新年快乐！！！
-
-马上就到2025年了，是阿猹的高考年，也会是阿猹重新正式开始写歌的一年！
-春节可能会有新歌噢！
-阿猹提前祝大家，在新的一年里，每天开心，吃饱饱穿暖暖，做一个可爱的人！
-新年快乐鸭！~
-]]></content>
   </entry>
   <entry>
     <title>数模A题小记：把校园圈项目先跑起来！</title>
@@ -622,6 +649,75 @@ Louvain 好用，但不是每台电脑都有。所以第一问脚本加了回退
       </tags>
   </entry>
   <entry>
+    <title>更新说明</title>
+    <url>/2026/03/29/%E6%9B%B4%E6%96%B0%E8%AF%B4%E6%98%8E%202026.3.29/</url>
+    <content><![CDATA[2026.3.29 更新说明
+
+
+
+
+
+添加了一个表情包风格的扫雷游戏（Fork 自https://github.com/muan/emoji-minesweeper）
+添加了友情链接板块，欢迎来和阿猹交换友链！~😘
+添加了基于 Microsoft Azure 云服务器搭建的，基于开源项目 Cloudreve （https://github.com/cloudreve/cloudreve）的，基于 OneDrive 存储的，基于我申请好久才申请下来的 GitHub Education 学生认证的（bushi）云盘，目前容量 5T ，以后有💴了可能会考虑用 NAS 存储（因为 OneDrive 稳定性有待商榷😟不过白嫖嘛……就轮不到我抱怨稳定性了哈哈😂）
+添加了基于开源项目 Alist （https://github.com/AlistGo/alist）和百度网盘 WebDAV 功能搭建的网盘（没错，要和云盘区别一下），由于一些原因暂不开放使用。
+休息了一段时间……学校事儿挺多的😥
+添加了基于开源项目 EmulatorJS （https://github.com/EmulatorJS/EmulatorJS）搭建的在线街机平台（游戏本体资源系网络收集）。起初打算用 Cloudreve 云盘存储游戏本体的ROM文件，但是后来发现 Cloudreve 的直链不固定，用本地 WebDAV 搞半天死活也搞不好（已经给白嫖的服务器搞崩两次了🥹），于是果断换了 Alist 网盘，使用 Vercel 给百度网盘传过来的链接解密，搞了好久才终于搞好这个东西……
+添加了一个强大的在线开发人员工具箱IT Tools （https://github.com/CorentinTh/it-tools），这是目前为止最轻松的一个项目了……只用我 Fork 一下原项目，去 Vercel 上部署（没报过错），然后去 Cloudflare 改一下 DNS，把 Vercel 给的域名换成我的网站域名就完了……真希望以后每个项目都能这么轻松……😂
+添加了一个很有意思的文本加密工具 Abracadabra 魔曰（https://github.com/SheepChef/Abracadabra）&gt;（所以为什么要去这么奇怪的名字啊喂），也没花多少时间，和 IT Tools 差不多吧，步骤也一样，不过中途发现 Fork 错项目了（？），没办法，看板娘可爱捏！~😘
+添加了一个很强大的、将宝可梦与轻度 Rogue 结合起来的在线小游戏，但是我目前还没时间玩（
+
+添加了 Groceries Box 杂货箱的分类功能以及视图切换功能（因为里边的东西越来越多了，这样子应该会方便些吧😎）
+]]></content>
+      <categories>
+        <category>更新说明</category>
+      </categories>
+      <tags>
+        <tag>更新说明</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>更新说明</title>
+    <url>/2026/03/11/%E6%9B%B4%E6%96%B0%E8%AF%B4%E6%98%8E%202026.3.11/</url>
+    <content><![CDATA[2026.3.11 更新说明
+
+
+
+
+
+
+添加了 Groceries Box 里的 ASCII Art Converter 板块 (就是一个图片转 ASCII 字符画的小工具)。
+排版了 Groceries Box 的卡片样式。
+添加了 Groceries Box 里的 Emoji Combiner 板块，使用 Cloudflare Workers AI，调用模型 llama-4-scout-17b-16e-instruct ，通过 Cloudflare Workers 完成前后端对接。
+添加了 ASCII Art Converter 的 “切换显示底色” 功能，添加了一键复制生成结果的功能。
+添加了 Emoji Combiner 的表情选择数量，修改了表情显示的排列方式。
+修改了 ASCII Art Converter 的输出结果显示逻辑，修复了由于图片过大而导致无法完整显示输出结果的 Bug。
+由于 Cloudflare Workers AI在国内无法访问，Emoji Combiner 的输出结果无法显示，将 Emoji Combiner 本体移植到 Vercel 进行云端部署，借用 Vercel 的加速节点来实现访问 Cloudflare Workers AI。
+添加了 Groceries Box 卡片的边框特效样式。
+添加了 ASCII Art Converter 和 Emoji Combiner 的手机端适配。
+添加了 Groceries Box 里的 PDF Craft （https://github.com/PDFCraftTool/pdfcraft）这个开源 PDF 在线编辑器，将其部署到 Vercel 进行快速访问。
+修改了文章《收拾，整理，以及翻新…》里引用 GitHub 项目链接错误的问题。
+修改了一些文章和杂货箱卡片的 Tag。
+]]></content>
+      <categories>
+        <category>更新说明</category>
+      </categories>
+      <tags>
+        <tag>更新说明</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>新年快乐！！</title>
+    <url>/2024/12/31/%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90%EF%BC%81%EF%BC%81/</url>
+    <content><![CDATA[新年快乐！！！
+
+马上就到2025年了，是阿猹的高考年，也会是阿猹重新正式开始写歌的一年！
+春节可能会有新歌噢！
+阿猹提前祝大家，在新的一年里，每天开心，吃饱饱穿暖暖，做一个可爱的人！
+新年快乐鸭！~
+]]></content>
+  </entry>
+  <entry>
     <title>让Tinyhttpd跑起我的个人博客</title>
     <url>/2026/05/16/%E8%AE%A9Tinyhttpd%E8%B7%91%E8%B5%B7%E6%88%91%E7%9A%84%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/</url>
     <content><![CDATA[这篇算是给 2025 年寒假专业实践作业补档。
@@ -673,34 +769,6 @@ Tinyhttpd 本身很小，但它刚好把很多东西串了起来：C 语言、�
         <tag>Tinyhttpd</tag>
         <tag>C语言</tag>
         <tag>个人博客</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>更新说明</title>
-    <url>/2026/03/29/%E6%9B%B4%E6%96%B0%E8%AF%B4%E6%98%8E%202026.3.29/</url>
-    <content><![CDATA[2026.3.29 更新说明
-
-
-
-
-
-添加了一个表情包风格的扫雷游戏（Fork 自https://github.com/muan/emoji-minesweeper）
-添加了友情链接板块，欢迎来和阿猹交换友链！~😘
-添加了基于 Microsoft Azure 云服务器搭建的，基于开源项目 Cloudreve （https://github.com/cloudreve/cloudreve）的，基于 OneDrive 存储的，基于我申请好久才申请下来的 GitHub Education 学生认证的（bushi）云盘，目前容量 5T ，以后有💴了可能会考虑用 NAS 存储（因为 OneDrive 稳定性有待商榷😟不过白嫖嘛……就轮不到我抱怨稳定性了哈哈😂）
-添加了基于开源项目 Alist （https://github.com/AlistGo/alist）和百度网盘 WebDAV 功能搭建的网盘（没错，要和云盘区别一下），由于一些原因暂不开放使用。
-休息了一段时间……学校事儿挺多的😥
-添加了基于开源项目 EmulatorJS （https://github.com/EmulatorJS/EmulatorJS）搭建的在线街机平台（游戏本体资源系网络收集）。起初打算用 Cloudreve 云盘存储游戏本体的ROM文件，但是后来发现 Cloudreve 的直链不固定，用本地 WebDAV 搞半天死活也搞不好（已经给白嫖的服务器搞崩两次了🥹），于是果断换了 Alist 网盘，使用 Vercel 给百度网盘传过来的链接解密，搞了好久才终于搞好这个东西……
-添加了一个强大的在线开发人员工具箱IT Tools （https://github.com/CorentinTh/it-tools），这是目前为止最轻松的一个项目了……只用我 Fork 一下原项目，去 Vercel 上部署（没报过错），然后去 Cloudflare 改一下 DNS，把 Vercel 给的域名换成我的网站域名就完了……真希望以后每个项目都能这么轻松……😂
-添加了一个很有意思的文本加密工具 Abracadabra 魔曰（https://github.com/SheepChef/Abracadabra）&gt;（所以为什么要去这么奇怪的名字啊喂），也没花多少时间，和 IT Tools 差不多吧，步骤也一样，不过中途发现 Fork 错项目了（？），没办法，看板娘可爱捏！~😘
-添加了一个很强大的、将宝可梦与轻度 Rogue 结合起来的在线小游戏，但是我目前还没时间玩（
-
-添加了 Groceries Box 杂货箱的分类功能以及视图切换功能（因为里边的东西越来越多了，这样子应该会方便些吧😎）
-]]></content>
-      <categories>
-        <category>更新说明</category>
-      </categories>
-      <tags>
-        <tag>更新说明</tag>
       </tags>
   </entry>
   <entry>
